@@ -1,0 +1,41 @@
+15 25
+Central_Hospital H
+North_Medical_Center H
+East_Care_Clinic H
+Sector_A1 N
+Sector_A2 N
+Sector_B1 N
+Sector_B2 N
+Tech_University N
+Main_Bazaar N
+Civic_Square N
+Industrial_Park N
+River_Bridge N
+South_Terminal N
+West_Enclave N
+Metro_Hub N
+Central_Hospital Sector_A1 2.4
+Central_Hospital Civic_Square 1.8
+Central_Hospital West_Enclave 3.7
+North_Medical_Center Sector_A2 2.2
+North_Medical_Center Sector_B1 2.7
+North_Medical_Center Civic_Square 4.5
+East_Care_Clinic Sector_B2 4.3
+East_Care_Clinic South_Terminal 2.4
+East_Care_Clinic Industrial_Park 2.5
+Sector_A1 Sector_A2 1.9
+Sector_A1 Tech_University 3.1
+Sector_A2 Sector_B1 4.9
+Sector_A2 Main_Bazaar 7.5
+Sector_B1 Sector_B2 3.2
+Sector_B1 River_Bridge 2.8
+Sector_B2 Main_Bazaar 1.7
+Sector_B2 South_Terminal 2.1
+Tech_University Main_Bazaar 2.0
+Tech_University Civic_Square 2.0
+Main_Bazaar Civic_Square 1.4
+Civic_Square West_Enclave 5.5
+Industrial_Park River_Bridge 3.4
+River_Bridge West_Enclave 2.9
+River_Bridge South_Terminal 5.9
+Metro_Hub Main_Bazaar 2.6
